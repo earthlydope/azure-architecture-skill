@@ -1,0 +1,1067 @@
+{
+ "note": "Canonical Microsoft cloud service names with aliases. Names are as last known; status is NOT recorded here (see the service register).",
+ "services": [
+  {
+   "name": "Azure Container Apps",
+   "category": "compute",
+   "aliases": [
+    "Container Apps",
+    "ACA"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Kubernetes Service",
+   "category": "compute",
+   "aliases": [
+    "AKS",
+    "Kubernetes Service"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure App Service",
+   "category": "compute",
+   "aliases": [
+    "App Service",
+    "Web Apps"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Functions",
+   "category": "compute",
+   "aliases": [
+    "Function App",
+    "Functions app"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Functions"
+   ]
+  },
+  {
+   "name": "Azure Container Registry",
+   "category": "compute",
+   "aliases": [
+    "Container Registry",
+    "ACR"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Container Instances",
+   "category": "compute",
+   "aliases": [
+    "Container Instances"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Virtual Machines",
+   "category": "compute",
+   "aliases": [
+    "Azure Virtual Machines",
+    "Virtual Machine Scale Sets"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "VM"
+   ]
+  },
+  {
+   "name": "Azure Event Hubs",
+   "category": "integration",
+   "aliases": [
+    "Event Hubs",
+    "Event Hub"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Event Hubs Premium"
+   ]
+  },
+  {
+   "name": "Event Hubs Capture",
+   "category": "integration",
+   "aliases": [
+    "Event Hubs Capture"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Capture"
+   ]
+  },
+  {
+   "name": "Azure Schema Registry",
+   "category": "integration",
+   "aliases": [
+    "Schema Registry"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Service Bus",
+   "category": "integration",
+   "aliases": [
+    "Service Bus"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Event Grid",
+   "category": "integration",
+   "aliases": [
+    "Event Grid"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Logic Apps",
+   "category": "integration",
+   "aliases": [
+    "Logic Apps",
+    "Logic App"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure API Management",
+   "category": "integration",
+   "aliases": [
+    "API Management",
+    "APIM"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Data Factory",
+   "category": "integration",
+   "aliases": [
+    "Data Factory",
+    "ADF"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Web PubSub",
+   "category": "integration",
+   "aliases": [
+    "Web PubSub"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure SignalR Service",
+   "category": "integration",
+   "aliases": [
+    "SignalR"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Stream Analytics",
+   "category": "analytics",
+   "aliases": [
+    "Stream Analytics",
+    "ASA"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure SQL Database",
+   "category": "data",
+   "aliases": [
+    "SQL Database",
+    "Azure SQL"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "SQL backups"
+   ]
+  },
+  {
+   "name": "Azure SQL Managed Instance",
+   "category": "data",
+   "aliases": [
+    "SQL Managed Instance"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Database for PostgreSQL",
+   "category": "data",
+   "aliases": [
+    "PostgreSQL flexible server",
+    "Azure Database for PostgreSQL"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Cosmos DB",
+   "category": "data",
+   "aliases": [
+    "Cosmos DB",
+    "CosmosDB"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Managed Redis",
+   "category": "data",
+   "aliases": [
+    "Managed Redis"
+   ],
+   "old_names": [
+    "Azure Cache for Redis",
+    "Redis Cache"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Storage",
+   "category": "data",
+   "aliases": [
+    "Storage account",
+    "Blob Storage",
+    "Data Lake Storage",
+    "ADLS"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Storage"
+   ]
+  },
+  {
+   "name": "Azure Data Explorer",
+   "category": "analytics",
+   "aliases": [
+    "Data Explorer",
+    "ADX",
+    "Kusto"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Microsoft Fabric",
+   "category": "analytics",
+   "aliases": [
+    "Fabric"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Fabric Apps",
+   "category": "analytics",
+   "aliases": [
+    "Fabric App",
+    "Fabric Apps"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "OneLake",
+   "category": "analytics",
+   "aliases": [
+    "OneLake"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Fabric Lakehouse",
+   "category": "analytics",
+   "aliases": [
+    "Lakehouse"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Fabric Warehouse",
+   "category": "analytics",
+   "aliases": [
+    "Fabric Warehouse"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "SQL database in Fabric",
+   "category": "analytics",
+   "aliases": [
+    "SQL database in Fabric"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Fabric Eventstream",
+   "category": "analytics",
+   "aliases": [
+    "Eventstream",
+    "Eventstreams"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Fabric Eventhouse",
+   "category": "analytics",
+   "aliases": [
+    "Eventhouse",
+    "KQL database"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Fabric Activator",
+   "category": "analytics",
+   "aliases": [
+    "Activator"
+   ],
+   "old_names": [
+    "Data Activator",
+    "Reflex"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Fabric Real-Time Dashboards",
+   "category": "analytics",
+   "aliases": [
+    "Real-Time Dashboard",
+    "Real-Time Dashboards"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Fabric Data Science",
+   "category": "analytics",
+   "aliases": [
+    "Data Science",
+    "MLflow"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Fabric Data Factory pipelines",
+   "category": "analytics",
+   "aliases": [
+    "Data pipeline",
+    "Data pipelines",
+    "Dataflow Gen2"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Pipelines"
+   ]
+  },
+  {
+   "name": "Fabric Operations agents",
+   "category": "ai",
+   "aliases": [
+    "Operations Agent",
+    "Operations Agents"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Fabric data agents",
+   "category": "ai",
+   "aliases": [
+    "Fabric data agent",
+    "data agents"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Power BI",
+   "category": "analytics",
+   "aliases": [
+    "Power BI",
+    "semantic model"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Databricks",
+   "category": "analytics",
+   "aliases": [
+    "Databricks"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Synapse Analytics",
+   "category": "analytics",
+   "aliases": [
+    "Synapse"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Microsoft Purview",
+   "category": "governance",
+   "aliases": [
+    "Purview"
+   ],
+   "old_names": [
+    "Azure Purview"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Microsoft Foundry",
+   "category": "ai",
+   "aliases": [
+    "Foundry",
+    "Foundry Agent Service"
+   ],
+   "old_names": [
+    "Azure AI Foundry",
+    "Azure AI Studio",
+    "AI Studio"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure OpenAI",
+   "category": "ai",
+   "aliases": [
+    "Azure OpenAI",
+    "OpenAI models in Foundry"
+   ],
+   "old_names": [
+    "Azure OpenAI Service"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure AI Content Safety",
+   "category": "ai",
+   "aliases": [
+    "Content Safety",
+    "Prompt Shields",
+    "groundedness detection"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure AI Search",
+   "category": "ai",
+   "aliases": [
+    "AI Search"
+   ],
+   "old_names": [
+    "Azure Cognitive Search",
+    "Cognitive Search"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure AI Language",
+   "category": "ai",
+   "aliases": [
+    "AI Language"
+   ],
+   "old_names": [
+    "Text Analytics",
+    "LUIS"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure AI Document Intelligence",
+   "category": "ai",
+   "aliases": [
+    "Document Intelligence"
+   ],
+   "old_names": [
+    "Form Recognizer"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Machine Learning",
+   "category": "ai",
+   "aliases": [
+    "Azure Machine Learning",
+    "Azure ML",
+    "AML"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Microsoft Entra ID",
+   "category": "identity",
+   "aliases": [
+    "Entra ID",
+    "Microsoft Entra",
+    "Entra"
+   ],
+   "old_names": [
+    "Azure Active Directory",
+    "Azure AD",
+    "AAD"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Conditional Access",
+   "category": "identity",
+   "aliases": [
+    "Conditional Access"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Privileged Identity Management",
+   "category": "identity",
+   "aliases": [
+    "Privileged Identity Management",
+    "PIM"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Managed identities",
+   "category": "identity",
+   "aliases": [
+    "Managed identity",
+    "Managed identities",
+    "workload identity"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Entra B2B collaboration",
+   "category": "identity",
+   "aliases": [
+    "B2B",
+    "guest access",
+    "cross-tenant access"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Microsoft Defender for Cloud",
+   "category": "security",
+   "aliases": [
+    "Defender for Cloud",
+    "Defender CSPM"
+   ],
+   "old_names": [
+    "Azure Security Center",
+    "Azure Defender"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Microsoft Sentinel",
+   "category": "security",
+   "aliases": [
+    "Sentinel"
+   ],
+   "old_names": [
+    "Azure Sentinel"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Microsoft Defender XDR",
+   "category": "security",
+   "aliases": [
+    "Defender XDR"
+   ],
+   "old_names": [
+    "Microsoft 365 Defender"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Key Vault",
+   "category": "security",
+   "aliases": [
+    "Key Vault"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Managed HSM",
+   "category": "security",
+   "aliases": [
+    "Managed HSM"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure DDoS Protection",
+   "category": "security",
+   "aliases": [
+    "DDoS Protection",
+    "DDoS IP Protection",
+    "DDoS"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Web Application Firewall",
+   "category": "security",
+   "aliases": [
+    "Web Application Firewall",
+    "WAF"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Firewall",
+   "category": "networking",
+   "aliases": [
+    "Azure Firewall",
+    "Firewall Premium"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Firewall"
+   ]
+  },
+  {
+   "name": "Azure Application Gateway",
+   "category": "networking",
+   "aliases": [
+    "Application Gateway",
+    "App Gateway"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Front Door",
+   "category": "networking",
+   "aliases": [
+    "Front Door"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Traffic Manager",
+   "category": "networking",
+   "aliases": [
+    "Traffic Manager"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Private Link",
+   "category": "networking",
+   "aliases": [
+    "Private Link",
+    "private endpoint",
+    "private endpoints"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Private DNS",
+   "category": "networking",
+   "aliases": [
+    "Private DNS",
+    "Private DNS zones",
+    "DNS Private Resolver"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure VPN Gateway",
+   "category": "networking",
+   "aliases": [
+    "VPN Gateway",
+    "site-to-site VPN"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure ExpressRoute",
+   "category": "networking",
+   "aliases": [
+    "ExpressRoute"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Bastion",
+   "category": "networking",
+   "aliases": [
+    "Bastion"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Virtual Network",
+   "category": "networking",
+   "aliases": [
+    "Virtual network",
+    "VNet",
+    "hub and spoke",
+    "spoke virtual network",
+    "hub virtual network"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Virtual WAN",
+   "category": "networking",
+   "aliases": [
+    "Virtual WAN"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure NAT Gateway",
+   "category": "networking",
+   "aliases": [
+    "NAT Gateway"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Network security groups",
+   "category": "networking",
+   "aliases": [
+    "Network security group",
+    "NSG",
+    "NSGs"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Virtual Network Manager",
+   "category": "networking",
+   "aliases": [
+    "Virtual Network Manager",
+    "AVNM"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Maps",
+   "category": "ux",
+   "aliases": [
+    "Azure Maps"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Static Web Apps",
+   "category": "ux",
+   "aliases": [
+    "Static Web Apps"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Power Apps",
+   "category": "ux",
+   "aliases": [
+    "Power Apps",
+    "model-driven app"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Dataverse",
+   "category": "data",
+   "aliases": [
+    "Dataverse"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Microsoft Teams",
+   "category": "ux",
+   "aliases": [
+    "Microsoft Teams",
+    "Teams account",
+    "Teams app"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Teams"
+   ]
+  },
+  {
+   "name": "Azure Monitor",
+   "category": "operations",
+   "aliases": [
+    "Azure Monitor"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Log Analytics",
+   "category": "operations",
+   "aliases": [
+    "Log Analytics"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Application Insights",
+   "category": "operations",
+   "aliases": [
+    "Application Insights",
+    "App Insights"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Monitor Agent",
+   "category": "operations",
+   "aliases": [
+    "Azure Monitor Agent",
+    "AMA"
+   ],
+   "old_names": [
+    "Log Analytics agent",
+    "Microsoft Monitoring Agent",
+    "MMA"
+   ],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Managed Grafana",
+   "category": "operations",
+   "aliases": [
+    "Managed Grafana",
+    "Grafana"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Load Testing",
+   "category": "operations",
+   "aliases": [
+    "Load Testing"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Chaos Studio",
+   "category": "operations",
+   "aliases": [
+    "Chaos Studio"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Policy",
+   "category": "governance",
+   "aliases": [
+    "Azure Policy"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Policy"
+   ]
+  },
+  {
+   "name": "Management groups",
+   "category": "governance",
+   "aliases": [
+    "Management group",
+    "Management groups"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Microsoft Cost Management",
+   "category": "governance",
+   "aliases": [
+    "Cost Management"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Lighthouse",
+   "category": "governance",
+   "aliases": [
+    "Lighthouse"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Advisor",
+   "category": "governance",
+   "aliases": [
+    "Azure Advisor"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Advisor"
+   ]
+  },
+  {
+   "name": "Azure Backup",
+   "category": "resilience",
+   "aliases": [
+    "Azure Backup"
+   ],
+   "old_names": [],
+   "label_aliases": [
+    "Backup"
+   ]
+  },
+  {
+   "name": "Azure Site Recovery",
+   "category": "resilience",
+   "aliases": [
+    "Site Recovery",
+    "ASR"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure DevOps",
+   "category": "devops",
+   "aliases": [
+    "Azure DevOps",
+    "Azure Pipelines",
+    "Azure Repos"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "GitHub",
+   "category": "devops",
+   "aliases": [
+    "GitHub",
+    "GitHub Actions",
+    "GitHub Advanced Security"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Bicep",
+   "category": "devops",
+   "aliases": [
+    "Bicep"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Terraform",
+   "category": "devops",
+   "aliases": [
+    "Terraform"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Verified Modules",
+   "category": "devops",
+   "aliases": [
+    "Azure Verified Modules",
+    "AVM"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Arc",
+   "category": "hybrid",
+   "aliases": [
+    "Azure Arc",
+    "Arc-enabled"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure IoT Hub",
+   "category": "hybrid",
+   "aliases": [
+    "IoT Hub"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  },
+  {
+   "name": "Azure Communication Services",
+   "category": "integration",
+   "aliases": [
+    "Communication Services"
+   ],
+   "old_names": [],
+   "label_aliases": []
+  }
+ ]
+}

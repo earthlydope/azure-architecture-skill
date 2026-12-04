@@ -1,0 +1,2 @@
+service,feature_or_sku,category,role_in_design,status,source_url,page_date,checked_on,regions_required,region_available,retirement_date,current_name_note,critical_path,decision_or_risk,icon_file,icon_pack_version
+Azure Event Hubs,"Premium, geo-replication",integration,event backbone,GA,https://learn.microsoft.com/azure/event-hubs/geo-replication,2026-07-10,YYYY-MM-DD,UK South; UK West,yes,,,yes,EXAMPLE ROW: replace with your own check,10xxx-icon-service-Event-Hubs.svg,Azure V25

@@ -1,0 +1,37 @@
+{
+ "packs": {
+  "azure": {
+   "title": "Azure Public Service Icons",
+   "version": "V25",
+   "source": "https://arch-center.azureedge.net/icons/Azure_Public_Service_Icons_V25.zip",
+   "page": "https://learn.microsoft.com/en-us/azure/architecture/icons/",
+   "page_date": "2026-07-09",
+   "downloaded_on": "2026-12-04",
+   "sha256": "f293d99252b3638557dd08ccbff9f2529083473d39b373fb2af29a7200351339",
+   "path": "azure/V25",
+   "files": 721
+  },
+  "fabric": {
+   "title": "Microsoft Fabric icons",
+   "version": "v6.1.0",
+   "source": "https://github.com/microsoft/fabric-samples/blob/main/docs-samples/Icons.zip",
+   "page": "https://learn.microsoft.com/en-us/fabric/fundamentals/icons",
+   "page_date": "2025-07-03",
+   "downloaded_on": "2026-12-04",
+   "sha256": "fc22e71b0545ed15e22c53f16bf4fb06ffe72daabd3c90a947a6e481c9675e6b",
+   "path": "fabric/Icons",
+   "files": 3168
+  },
+  "entra": {
+   "title": "Microsoft Entra architecture icons",
+   "version": "Oct 2023",
+   "source": "https://download.microsoft.com/download/3/1/a/31a56038-856a-4489-88e4-ee5a1c4352be/Microsoft%20Entra%20architecture%20icons%20-%20Oct%202023.zip",
+   "page": "https://learn.microsoft.com/en-us/entra/architecture/architecture-icons",
+   "page_date": "2023-08-15",
+   "downloaded_on": "2026-12-04",
+   "sha256": "4e07536706a2d092e6524e5417e2c861333fdbdb41c36f78d44dfa07ccc5eedc",
+   "path": "entra/Microsoft Entra architecture icons - Oct 2023",
+   "files": 14
+  }
+ }
+}

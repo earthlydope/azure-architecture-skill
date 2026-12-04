@@ -1,0 +1,2 @@
+id,view,gap,category,severity,evidence,fix,owner,status,date_raised
+G-001,Networking,EXAMPLE: private endpoints drawn without Private DNS zones or a hybrid resolution path,completeness,Medium,L3c page shows PEs; no DNS Private Resolver; customer resolves names over VPN,Add DNS Private Resolver inbound/outbound endpoints and conditional forwarders,,open,YYYY-MM-DD
